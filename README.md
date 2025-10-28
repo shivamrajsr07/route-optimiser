@@ -58,15 +58,6 @@ Route Optimizer is an intelligent trip planning platform that helps you find the
 
 ### Installation
 
-```bash
-# Clone the repository
-git clone https://github.com/mihirphalke1/route-optimizer.git
-
-# Install dependencies
-npm install
-
-# Start the development server
-npm run dev
 ```
 
 ## Usage
@@ -94,7 +85,7 @@ npm run dev
 
 ## How It Works
 
-The Smart Trip Planner uses a combination of algorithms to find the optimal route:
+The Smart Trip Planne uses a combination of algorithms to find the optimal route:
 
 1. **Graph Construction**: Builds a complete graph where locations are nodes and distances between them are edge weights
 2. **Distance Calculation**: Uses the OpenRouteService API to get real-world travel distances
