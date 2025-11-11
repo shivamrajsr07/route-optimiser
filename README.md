@@ -1,111 +1,86 @@
-# Route Optimizer
+# 🚗 Route Optimizer
 
-An intelligent route optimization tool with interactive visualizations, powered by Dijkstra's algorithm and WebAssembly.
+An intelligent **AI-powered route optimization system** with interactive visualizations, powered by **Dijkstra’s algorithm**, **WebAssembly**, and real-world geodata for fast, accurate, and educational route planning.
 
-## Overview
+---
 
-Route Optimizer is an intelligent trip planning platform that helps you find the most efficient route between multiple destinations. Using advanced algorithms like Dijkstra's, enhanced with WebAssembly performance, it calculates the optimal path to visit all your locations while minimizing travel distance and time.
+## 🌍 Overview
 
-## Demo
+**Route Optimizer** is a next-generation route planning and visualization platform that calculates the most efficient travel path between multiple destinations.
+
+It blends **graph theory**, **AI-driven optimization**, and **real-world map APIs** to build a smart system for logistics, delivery networks, and educational demos of shortest-path algorithms.
+
+This project demonstrates how cutting-edge web technologies and algorithms can turn complex pathfinding into an engaging visual experience.
+
+---
+
+## 💡 Novelty & Innovation
+
+- 🚀 **Hybrid Optimization Core** – Combines **Dijkstra’s Algorithm**, **WebAssembly**, and **OpenRouteService** data for near-native computation speed.  
+- 🎯 **Dual-Mode System** – 
+  - **Smart Trip Planner** for real-world route optimization.  
+  - **Route Designer** for simulating custom networks and weights.  
+- 🧠 **Algorithm Visualization** – Real-time step-by-step animation of how Dijkstra’s algorithm explores and discovers optimal routes.  
+- ⚙️ **Custom Weighted Graphs** – Users can design their own node networks and modify weights interactively.  
+- 🌗 **Adaptive Interface** – Modern UI built with **Tailwind CSS** and **Shadcn/UI**, featuring dark/light themes and accessibility support.  
+- 📈 **High Performance with WASM** – Computationally heavy logic runs inside **WebAssembly**, ensuring smooth real-time rendering.  
+
+---
+
+## 🎬 Demo
 
 <div align="center">
   <img src="public/route-optimizer-demo.gif" alt="Route Optimizer Demo" width="800">
 </div>
 
-> **Note:** To add your own GIF, create a route-optimizer-demo.gif file in the public folder by recording your application in action. The GIF should demonstrate key features like adding locations, finding the optimal route, and viewing the results.
+> **Tip:** Replace this GIF with your app recording. It should demonstrate location search, route generation, and Dijkstra’s visualization.
 
-## Features
+---
 
-### Smart Trip Planner
+## ⚙️ Core Features
 
-- **Interactive Map-Based UI**: Search for and add multiple real-world locations with an intuitive interface
-- **Location Search**: Integrated with OpenStreetMap's Nominatim API for global location search
-- **Optimal Route Calculation**: Uses Dijkstra's algorithm to find the shortest path connecting all locations
-- **Visual Route Display**: Shows the optimized route on an interactive map with numbered markers
-- **Animation**: Visualizes how the algorithm discovers the route step-by-step
-- **Educational Component**: Includes explanations about how the algorithm works
-- **Travel Statistics**: Shows total distance and provides an ordered list of stops
-- **Dark/Light Mode Support**: Fully integrated with the application theme system for comfortable viewing in any environment
-- **Export and Share**: Export your optimized routes as JSON data or share them with others
-- **Travel Mode Options**: Choose between driving, walking, or cycling modes
-- **Auto-Zoom**: Map automatically adjusts to show all locations after finding a route
-- **Smooth Navigation**: Scroll-to-top button for easy page navigation
+### 🧭 Smart Trip Planner
+- Search and add **multiple real-world destinations** using OpenStreetMap’s Nominatim API  
+- Find the **shortest path** across all destinations using **Dijkstra’s algorithm**  
+- Visualize the algorithm’s exploration process step-by-step  
+- Auto-zoom map with **numbered location markers**  
+- Display **distance, travel mode, and stop order** dynamically  
+- Export optimized routes as **JSON** or share them instantly  
+- Choose between **driving, walking, or cycling** modes  
+- **Dark/Light theme toggle** with smooth transitions  
 
-### Route Designer
+### 🧩 Route Designer
+- Build a **custom graph** with draggable nodes and weighted edges  
+- Modify edge weights manually to simulate distances or times  
+- View **real-time shortest path results**  
+- Visualize how Dijkstra’s algorithm explores the graph  
+- High-speed rendering powered by **WebAssembly**
 
-- **Custom Network Creation**: Design your own network of nodes and connections
-- **Weighted Paths**: Assign custom weights to connections based on distance, time, or other metrics
-- **Real-time Calculation**: Instantly find the shortest path using Dijkstra's algorithm
-- **Step-by-Step Visualization**: Watch how the algorithm explores the graph to find the optimal solution
-- **High Performance**: Core algorithm compiled to WebAssembly for near-native speed
+---
 
-## Technologies Used
+## 🧠 Tech Stack
 
-- **React** with TypeScript for the frontend
-- **Leaflet.js** for interactive maps
-- **OpenStreetMap** with Nominatim for geocoding and location search
-- **OSRM** (Open Source Routing Machine) for route calculation between points
-- **Dijkstra's Algorithm** for finding optimal paths
-- **WebAssembly** for high-performance route calculations
-- **Tailwind CSS** and **shadcn/ui** for styling
-- **Vite** for fast development and bundling
+| Layer | Technology |
+|-------|-------------|
+| **Frontend** | React + TypeScript |
+| **Maps & Visualization** | Leaflet.js + OpenStreetMap |
+| **Routing Engine** | OSRM + Dijkstra’s Algorithm |
+| **Performance Layer** | WebAssembly (WASM) |
+| **Styling** | Tailwind CSS + Shadcn/UI |
+| **Build Tool** | Vite |
+| **APIs** | Nominatim API, OpenRouteService |
 
-## Getting Started
+---
+
+## 🚀 Getting Started
 
 ### Prerequisites
-
-- Node.js 16+ and npm
+- Node.js **v16+**
+- npm (or yarn)
 
 ### Installation
-
-```
-
-## Usage
-
-### Smart Trip Planner
-
-1. Navigate to the Smart Trip Planner page
-2. Search for locations using the search bar
-3. Click on search results to add them to your trip
-4. Click "Find Best Route" to calculate the optimal route
-5. View the route on the map and the ordered list of stops
-6. Use the animation feature to see how the algorithm works
-7. Toggle between light and dark mode using the theme switcher in the header
-8. Export your route as JSON or share it with the dedicated buttons
-9. Switch between travel modes (driving, walking, cycling) using the mode selector
-
-### Route Designer
-
-1. Navigate to the Route Designer page
-2. Add nodes by clicking on the map
-3. Create connections between nodes
-4. Set weights for connections
-5. Select start and end points
-6. Calculate and visualize the optimal route
-
-## How It Works
-
-The Smart Trip Planne uses a combination of algorithms to find the optimal route:
-
-1. **Graph Construction**: Builds a complete graph where locations are nodes and distances between them are edge weights
-2. **Distance Calculation**: Uses the OpenRouteService API to get real-world travel distances
-3. **Path Finding**: Applies Dijkstra's algorithm to find the shortest path between each pair of locations
-4. **Route Optimization**: Uses the Nearest Neighbor algorithm with 2-opt improvement to solve the Traveling Salesperson Problem
-
-## Accessibility Features
-
-- **Responsive Design**: Works on devices of all sizes
-- **Keyboard Navigation**: Fully navigable using keyboard controls
-- **Dark/Light Themes**: Support for different visual preferences and reduced eye strain
-- **High Contrast UI**: Clear visual distinction between UI elements
-- **Screen Reader Support**: Semantic HTML and ARIA attributes for assistive technologies
-
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-## Acknowledgments
-
-- OpenStreetMap contributors
-- The Leaflet.js project
-- OSRM project for the routing engine
+```bash
+git clone https://github.com/<your-username>/route-optimizer.git
+cd route-optimizer
+npm install
+npm run dev
